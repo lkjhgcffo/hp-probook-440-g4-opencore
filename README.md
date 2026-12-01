@@ -8,12 +8,14 @@ OpenCore EFI for the HP ProBook 440 G4. Tested on macOS Sonoma 14.8.9.
 |---|---|
 | CPU | Intel Core i3-7100U (Kaby Lake) |
 | iGPU | Intel HD Graphics 620 |
-| RAM | 8 GB DDR4 |
-| SSD | Apacer AS350 256 GB SATA |
+| RAM | 8 GB DDR4 (4 GB stock plus 4 GB added) |
+| SSD | Apacer AS350 256 GB SATA (not the stock drive) |
 | Wi-Fi / BT | Intel Dual Band Wireless-AC 7265 |
 | Audio | Conexant CX8200 |
 | Ethernet | Realtek RTL8111 |
 | Trackpad | Synaptics (SMBus) |
+
+This unit is upgraded. Stock units can have other RAM and drives. RAM and drive do not need changes in the EFI.
 
 SMBIOS is MacBookAir8,1.
 
